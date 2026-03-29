@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Dell XPS 13",
+    "price": 1299.99,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop",
+    "category": "ultrabook",
+    "description": "Ultra-thin and powerful laptop with 13th Gen Intel Core i7, 16GB RAM, 512GB SSD, stunning InfinityEdge display.",
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "name": "MacBook Pro 14",
+    "price": 1999.99,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop",
+    "category": "professional",
+    "description": "Apple M2 Pro chip, 16GB unified memory, 1TB SSD, Liquid Retina XDR display, perfect for professionals.",
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "name": "ASUS ROG Strix",
+    "price": 1599.99,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=300&fit=crop",
+    "category": "gaming",
+    "description": "Gaming beast with RTX 4070, Intel i9, 32GB DDR5 RAM, 1TB NVMe SSD, 240Hz display.",
+    "stock": 15
+  },
+  {
+    "id": 4,
+    "name": "HP Spectre x360",
+    "price": 1499.99,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=300&fit=crop",
+    "category": "2in1",
+    "description": "2-in-1 convertible laptop with Intel Core i7, 16GB RAM, 1TB SSD, OLED touchscreen.",
+    "stock": 12
+  },
+  {
+    "id": 5,
+    "name": "Lenovo ThinkPad X1",
+    "price": 1799.99,
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop",
+    "category": "business",
+    "description": "Business class laptop with military-grade durability, Intel Core i7, 32GB RAM, 1TB SSD.",
+    "stock": 20
+  },
+  {
+    "id": 6,
+    "name": "Acer Predator Helios",
+    "price": 1899.99,
+    "image": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?w=400&h=300&fit=crop",
+    "category": "gaming",
+    "description": "High-end gaming laptop with RTX 4080, Intel i9, 32GB RAM, 2TB SSD, 360Hz display.",
+    "stock": 6
+  }
+]
